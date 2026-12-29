@@ -18,3 +18,9 @@ Unauthorized reproduction, modification, redistribution
 or commercial use of the original content is prohibited.
 
 Third-party components remain subject to their respective licenses.
+
+## 🎮 Play / ゲームを遊ぶ
+
+🇯🇵 [日本語版](https://ananet-sureusagi.github.io/-Run-Sureusagi-/?lang=ja)
+
+🇺🇸 [English Version](https://ananet-sureusagi.github.io/-Run-Sureusagi-/?lang=en)
